@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"\>
+<suite name="API Contract Validation Test Suite" parallel="methods" thread-count="5">
+    
+    <test name="Admin API Tests">
+        <groups>
+            <run>
+                <include name="admin"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.angelone.api.tests.admin"/>
+        </packages>
+    </test>
+
+    <test name="User API Tests">
+        <groups>
+            <run>
+                <include name="user"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.angelone.api.tests.user"/>
+        </packages>
+    </test>
+
+    <test name="Public API Tests">
+        <groups>
+            <run>
+                <include name="public"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.angelone.api.tests.public"/>
+        </packages>
+    </test>
+
+</suite>
